@@ -292,13 +292,21 @@ input[type="button"] {
     text-decoration: none;
 }
 
-/* RODAPÉ */
+/* AJUSTE DO RODAPÉ COM CONTATOS */
 footer {
     background-color: #080e22;
     text-align: center;
-    padding: 25px;
+    padding: 25px 20px;
     color: #cbd5e1;
     font-size: 13px;
     border-top: 1px solid #2869d9;
     margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+footer p {
+    margin: 0;
+}
 }
