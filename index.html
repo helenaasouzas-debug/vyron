@@ -1,111 +1,242 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anuncie seu Veículo</title>
+    <title>VYRON - Vision in Motion</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="container">
-        <header>
-            <h1>Anuncie seu Veículo</h1>
-            <p>Preencha os dados abaixo para cadastrar seu veículo à venda.</p>
-        </header>
-        <form>
-            <!-- DADOS DO VEÍCULO -->
-            <fieldset>
-                <legend>Dados do Veículo</legend>
-                <label for="modelo">Modelo do veículo:</label>
-                <input type="text" id="modelo" name="modelo"
-                placeholder="Ex: Onix LT 1.0" required>
-                <label for="marca">Marca:</label>
-                <select id="marca" name="marca" required>
-                    <option value="">Selecione uma marca</option>
-                    <option value="Chevrolet">Chevrolet</option>
-                    <option value="Volkswagen">Volkswagen</option>
-                    <option value="Fiat">Fiat</option>
-                    <option value="Toyota">Toyota</option>
-                    <option value="Hyundai">Hyundai</option>
-                    <option value="Ford">Ford</option>
-                </select>
-                <label for="ano">Ano de fabricação:</label>
-                <input type="number" id="ano" name="ano"
-                min="1950" max="2026" required>
-                <label for="quilometragem">Quilometragem (km):</label>
-                <input type="number" id="quilometragem"
-                name="quilometragem" min="0" placeholder="Ex: 45000">
-                <label for="valor">Valor de venda (R$):</label>
-                <input type="number" id="valor" name="valor"
-                min="0" step="0.01" placeholder="Ex: 55000.00" required>
-                <label for="cor">Cor predominante:</label>
-                <input type="color" id="cor" name="cor" value="#000000">
-                <label for="data">Data de disponibilidade para visita:</label>
-                <input type="date" id="data" name="data">
-                <p class="subtitulo">Tipo de câmbio:</p>
-                <div class="opcoes">
-                    <label>
-                        <input type="radio" name="cambio"
-                        value="Manual" required>
-                        Manual
-                    </label>
-                    <label>
-                        <input type="radio" name="cambio"
-                        value="Automatico">
-                        Automático
-                    </label>
+
+    <!-- Header / Barra de Navegação -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="brand-name">VYRON</span>
+            <span class="brand-tagline">VISION IN MOTION</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-item active" onclick="navigate('inicio')">Início</a></li>
+                <li><a href="#sobre" class="nav-item" onclick="navigate('sobre')">Sobre Nós</a></li>
+                <li><a href="#servicos" class="nav-item" onclick="navigate('servicos')">Serviços</a></li>
+                <li><a href="#galeria" class="nav-item" onclick="navigate('galeria')">Galeria</a></li>
+                <li><a href="#orcamento" class="nav-item" onclick="navigate('orcamento')">Orçamento</a></li>
+                <li><a href="#fornecedores" class="nav-item" onclick="navigate('fornecedores')">Fornecedores</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Página Inicial / Hero -->
+    <section id="inicio" class="page-section active">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>VYRON - Vision in Motion</h1>
+                <p>Estética e Manutenção Automotiva de Alta Precisão em Canoas-RS</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="navigate('orcamento')">Solicitar Orçamento</button>
+                    <button class="btn-secondary" onclick="navigate('servicos')">Nossos Serviços</button>
                 </div>
-            </fieldset>
-            <!-- OPCIONAIS E CONTATO -->
-            <fieldset>
-                <legend>Opcionais e Contato</legend>
-                <p class="subtitulo">Opcionais do veículo:</p>
-                <div class="opcoes">
-                    <label>
-                        <input type="checkbox" name="opcionais"
-                        value="Ar-condicionado">
-                        Ar-condicionado
-                    </label>
-                    <label>
-                        <input type="checkbox" name="opcionais"
-                        value="Direcao">
-                        Direção hidráulica/elétrica
-                    </label>
-                    <label>
-                        <input type="checkbox" name="opcionais"
-                        value="Vidros eletricos">
-                        Vidros elétricos
-                    </label>
-                    <label>
-                        <input type="checkbox" name="opcionais"
-                        value="Airbag">
-                        Airbag
-                    </label>
-                    <label>
-                        <input type="checkbox" name="opcionais"
-                        value="Multimidia">
-                        Multimídia
-                    </label>
-                </div>
-                <label for="foto">Foto do veículo:</label>
-                <input type="file" id="foto" name="foto"
-                accept="image/*">
-                <label for="descricao">Descrição e observações:</label>
-                <textarea id="descricao" name="descricao"
-                rows="5"
-                placeholder="Descreva o estado de conservação, revisões, IPVA..."></textarea>
-                <label for="email">E-mail de contato:</label>
-                <input type="email" id="email" name="email"
-                placeholder="exemplo@email.com" required>
-            </fieldset>
-            <!-- BOTÕES -->
-            <div class="botoes">
-                <button type="submit">Cadastrar Veículo</button>
-                <button type="reset" class="limpar">
-                    Limpar Formulário
-                </button>
             </div>
-        </form>
-    </main>
+        </div>
+    </section>
+
+    <!-- Página Sobre Nós -->
+    <section id="sobre" class="page-section">
+        <div class="container">
+            <h2>Nossa História</h2>
+            <p class="about-text">
+                Fundada com o objetivo de elevar o padrão do cuidado automotivo, a VYRON nasceu da paixão pela precisão e pela estética de alto nível. Nosso compromisso é oferecer serviços que unem tecnologia de ponta e atenção aos mínimos detalhes em Canoas-RS.
+            </p>
+            <div class="pilares-grid">
+                <div class="card-pilar">
+                    <div class="icon">⚙️</div>
+                    <h3>Missão</h3>
+                    <p>Proporcionar excelência e inovação em serviços automotivos com segurança e transparência.</p>
+                </div>
+                <div class="card-pilar">
+                    <div class="icon">🧭</div>
+                    <h3>Visão</h3>
+                    <p>Ser referência nacional em qualidade, confiança e sustentabilidade no setor automotivo.</p>
+                </div>
+                <div class="card-pilar">
+                    <div class="icon">🛡️</div>
+                    <h3>Valores</h3>
+                    <p>Compromisso, integridade, paixão pela inovação e respeito contínuo ao cliente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página Serviços -->
+    <section id="servicos" class="page-section">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="card-service">
+                    <div class="service-icon">🚗</div>
+                    <h3>Lavagem Detalhada</h3>
+                    <p>Limpeza profunda e cuidadosa para cada detalhe do veículo, interior e exterior.</p>
+                    <button class="btn-small" onclick="navigate('orcamento')">Solicitar Orçamento</button>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">🔧</div>
+                    <h3>Montagem</h3>
+                    <p>Serviços de instalação e montagem de peças e acessórios com extrema precisão.</p>
+                    <button class="btn-small" onclick="navigate('orcamento')">Solicitar Orçamento</button>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Manutenção Mecânica</h3>
+                    <p>Check-up completo, reparos preventivos e correção de falhas mecânicas e elétricas.</p>
+                    <button class="btn-small" onclick="navigate('orcamento')">Solicitar Orçamento</button>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">🎨</div>
+                    <h3>Pintura Automotiva</h3>
+                    <p>Restauração e personalização de cor com tecnologia de pintura avançada e durável.</p>
+                    <button class="btn-small" onclick="navigate('orcamento')">Solicitar Orçamento</button>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">✨</div>
+                    <h3>Polimento</h3>
+                    <p>Remoção de imperfeições e riscos para um acabamento espelhado de alto brilho.</p>
+                    <button class="btn-small" onclick="navigate('orcamento')">Solicitar Orçamento</button>
+                </div>
+                <div class="card-service">
+                    <div class="service-icon">💎</div>
+                    <h3>Cristalização</h3>
+                    <p>Proteção duradoura com camada cristalina contra agentes externos e intempéries.</p>
+                    <button class="btn-small" onclick="navigate('orcamento')">Solicitar Orçamento</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página Galeria de Fotos -->
+    <section id="galeria" class="page-section">
+        <div class="container">
+            <h2>Galeria de Projetos</h2>
+            <div class="filter-buttons">
+                <button class="btn-filter active" onclick="filterGallery('todos')">Todos</button>
+                <button class="btn-filter" onclick="filterGallery('polimento')">Polimento</button>
+                <button class="btn-filter" onclick="filterGallery('pintura')">Pintura</button>
+                <button class="btn-filter" onclick="filterGallery('mecanica')">Mecânica</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="polimento">
+                    <div class="img-placeholder">Polimento Cerâmico</div>
+                    <h4>Polimento Cerâmico</h4>
+                </div>
+                <div class="gallery-item" data-category="pintura">
+                    <div class="img-placeholder">Pintura Personalizada</div>
+                    <h4>Pintura Personalizada</h4>
+                </div>
+                <div class="gallery-item" data-category="mecanica">
+                    <div class="img-placeholder">Revisão de Motor V8</div>
+                    <h4>Revisão de Motor V8</h4>
+                </div>
+                <div class="gallery-item" data-category="pintura">
+                    <div class="img-placeholder">Proteção de Pintura</div>
+                    <h4>Proteção de Pintura</h4>
+                </div>
+                <div class="gallery-item" data-category="polimento">
+                    <div class="img-placeholder">Detalhamento de Rodas</div>
+                    <h4>Detalhamento de Rodas</h4>
+                </div>
+                <div class="gallery-item" data-category="mecanica">
+                    <div class="img-placeholder">Manutenção Geral</div>
+                    <h4>Manutenção Geral</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página Form de Orçamento -->
+    <section id="orcamento" class="page-section">
+        <div class="container flex-row">
+            <div class="form-box">
+                <h2>Solicite seu Orçamento</h2>
+                <form id="form-orcamento" onsubmit="handleBudgetSubmit(event)">
+                    <div class="form-group">
+                        <label for="orc-nome">Nome Completo</label>
+                        <input type="text" id="orc-nome" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="orc-email">E-mail</label>
+                        <input type="email" id="orc-email" placeholder="seuemail@exemplo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="orc-telefone">Telefone / WhatsApp</label>
+                        <input type="tel" id="orc-telefone" placeholder="(51) 99999-9999" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="orc-servico">Serviço Desejado</label>
+                        <select id="orc-servico" required>
+                            <option value="">Selecione o serviço</option>
+                            <option value="lavagem">Lavagem Detalhada</option>
+                            <option value="montagem">Montagem</option>
+                            <option value="mecanica">Manutenção Mecânica</option>
+                            <option value="pintura">Pintura Automotiva</option>
+                            <option value="polimento">Polimento</option>
+                            <option value="cristalizacao">Cristalização</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="orc-mensagem">Mensagem / Detalhes do Veículo</label>
+                        <textarea id="orc-mensagem" rows="4" placeholder="Informe o modelo do carro/moto e observações"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <div class="info-box">
+                <h2>Nossa Localização</h2>
+                <div class="map-placeholder">
+                    <span>📍 Mapa Interativo de Canoas-RS</span>
+                </div>
+                <p><strong>Endereço:</strong> Av. Getúlio Vargas, 123 - Centro, Canoas - RS, 92010-240</p>
+                <a href="https://wa.me/5551999999999" target="_blank" class="btn-whatsapp">💬 Falar no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página Cadastro de Fornecedores -->
+    <section id="fornecedores" class="page-section">
+        <div class="container">
+            <div class="form-box central-form">
+                <h2>Cadastro de Novos Fornecedores</h2>
+                <p class="subtitle">Cadastre sua empresa para fornecer materiais e insumos para a VYRON.</p>
+                <form id="form-fornecedor" onsubmit="handleSupplierSubmit(event)">
+                    <div class="form-group">
+                        <label for="forn-empresa">Nome da Empresa</label>
+                        <input type="text" id="forn-empresa" placeholder="Razão Social ou Nome Fantasia" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="forn-contato">E-mail / Telefone de Contato</label>
+                        <input type="text" id="forn-contato" placeholder="comercial@empresa.com / (51) 99999-9999" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="forn-materiais">Tipos de Materiais / Insumos a Fornecer</label>
+                        <textarea id="forn-materiais" rows="3" placeholder="Ex: Tintas automotivas, cera, verniz, peças de reposição..." required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="forn-precos">Tabela de Preços e Proposta Comercial</label>
+                        <textarea id="forn-precos" rows="4" placeholder="Descreva os preços médios, condições de pagamento e prazos de entrega" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Cadastrar Fornecedor</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 VYRON Soluções Automotivas. Todos os direitos reservados.</p>
+            <p>Av. Getúlio Vargas, 123 - Centro, Canoas - RS</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
