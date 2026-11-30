@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYRON | Nossos Serviços</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo"><a href="index.html">VYRON</a></div>
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="sobrenos.html">Sobre Nós</a>
+            <a href="servicos.html" class="ativo">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="orcamento.html">Orçamento</a>
+            <a href="fornecedores.html">Fornecedores</a>
+        </nav>
+    </header>
+
+    <main class="principal">
+        <h1>Nossos Serviços</h1>
+
+        <!-- CARROSSEL DE SERVIÇOS -->
+        <section class="vyron-carrossel-secao" aria-label="Galeria de serviços VYRON">
+            <div class="vyron-carrossel-janela">
+                <div class="vyron-carrossel-trilho" id="carrosselTrilho">
+                    <figure class="vyron-slide">
+                        <img src="img/lavagemdetalhada.jpeg" alt="Lavagem detalhada VYRON">
+                        <figcaption>Lavagem Detalhada — Limpeza profunda e cuidadosa</figcaption>
+                    </figure>
+                    <figure class="vyron-slide">
+                        <img src="img/montagem.jpeg" alt="Montagem de peças VYRON">
+                        <figcaption>Montagem — Instalação de peças com precisão</figcaption>
+                    </figure>
+                    <figure class="vyron-slide">
+                        <img src="img/manutencaomecanica.jpeg" alt="Manutenção mecânica VYRON">
+                        <figcaption>Manutenção Mecânica — Check-up completo e prevenção</figcaption>
+                    </figure>
+                    <figure class="vyron-slide">
+                        <img src="img/pintura.jpeg" alt="Pintura automotiva VYRON">
+                        <figcaption>Pintura Automotiva — Restauração e personalização</figcaption>
+                    </figure>
+                    <figure class="vyron-slide">
+                        <img src="img/polimento.jpeg" alt="Polimento técnico VYRON">
+                        <figcaption>Polimento — Acabamento de alto brilho e remoção de riscos</figcaption>
+                    </figure>
+                    <figure class="vyron-slide">
+                        <img src="img/cristalizacao.jpeg" alt="Cristalização automotiva VYRON">
+                        <figcaption>Cristalização — Proteção duradoura contra agentes externos</figcaption>
+                    </figure>
+                </div>
+                <button type="button" class="vyron-carrossel-btn anterior" id="btnSlideAnterior">‹</button>
+                <button type="button" class="vyron-carrossel-btn proximo" id="btnSlideProximo">›</button>
+            </div>
+            <div class="vyron-carrossel-pontos" id="carrosselPontos"></div>
+        </section>
+
+        <!-- GRID DE SERVIÇOS -->
+        <section class="servicos">
+            <article class="card">
+                <div class="icone">🚘</div>
+                <div class="descricao">
+                    <h2>Lavagem Detalhada</h2>
+                    <p>Limpeza profunda e cuidadosa para cada detalhe do veículo, interior e exterior.</p>
+                    <a href="orcamento.html">Solicitar Orçamento</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="icone">⚙️</div>
+                <div class="descricao">
+                    <h2>Montagem</h2>
+                    <p>Serviços de instalação e montagem de peças e acessórios com precisão.</p>
+                    <a href="orcamento.html">Solicitar Orçamento</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="icone">🔧</div>
+                <div class="descricao">
+                    <h2>Manutenção Mecânica</h2>
+                    <p>Check-up completo, reparos e prevenção de falhas mecânicas e elétricas.</p>
+                    <a href="orcamento.html">Solicitar Orçamento</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="icone">🎨</div>
+                <div class="descricao">
+                    <h2>Pintura Automotiva</h2>
+                    <p>Restauração e personalização da cor com tecnologia de pintura avançada.</p>
+                    <a href="orcamento.html">Solicitar Orçamento</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="icone">✨</div>
+                <div class="descricao">
+                    <h2>Polimento</h2>
+                    <p>Remoção de imperfeições e riscos para um acabamento de alto brilho.</p>
+                    <a href="orcamento.html">Solicitar Orçamento</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="icone">💎</div>
+                <div class="descricao">
+                    <h2>Cristalização</h2>
+                    <p>Proteção duradoura com camada cristalina contra agentes externos.</p>
+                    <a href="orcamento.html">Solicitar Orçamento</a>
+                </div>
+            </article>
+        </section>
+
+        <a href="index.html" class="btn-voltar-inicio">← Voltar ao Início</a>
+    </main>
+
+    <footer>
+        <p>© 2026 VYRON. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/servicos.js"></script>
+</body>
+</html>
