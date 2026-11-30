@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYRON | Sobre Nós</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo"><a href="index.html">VYRON</a></div>
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="sobrenos.html" class="ativo">Sobre Nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="orcamento.html">Orçamento</a>
+            <a href="fornecedores.html">Fornecedores</a>
+        </nav>
+    </header>
+
+    <main class="principal">
+        <section class="historia-layout">
+            <div class="historia-texto">
+                <h1 class="principal">Nossa História</h1>
+                <p class="principal">
+                    Fundada com o objetivo de elevar o padrão do cuidado automotivo em Canoas-RS, a VYRON nasceu da paixão pela precisão e pela estética de alto nível. Nosso compromisso é oferecer serviços que unem tecnologia de ponta e atenção aos mínimos detalhes.
+                </p>
+            </div>
+            <div class="historia-midia">
+                <img src="img/fundo.png" alt="Oficina VYRON">
+            </div>
+        </section>
+
+        <!-- CARDS DOS PILARES INSTITUCIONAIS -->
+        <section class="cards-container">
+            <div class="card" data-chave="missao" tabindex="0">
+                <div class="icone">⚙️</div>
+                <h2>Missão</h2>
+                <p>Prestação de serviços automotivos com segurança, transparência e alta performance.</p>
+                <span class="card-dica">Clique para ver detalhes</span>
+            </div>
+            <div class="card" data-chave="visao" tabindex="0">
+                <div class="icone">🧭</div>
+                <h2>Visão</h2>
+                <p>Ser referência nacional em qualidade, confiança e sustentabilidade.</p>
+                <span class="card-dica">Clique para ver detalhes</span>
+            </div>
+            <div class="card" data-chave="valores" tabindex="0">
+                <div class="icone">🛡️</div>
+                <h2>Valores</h2>
+                <p>Compromisso, integridade, paixão pela inovação e respeito ao cliente.</p>
+                <span class="card-dica">Clique para ver detalhes</span>
+            </div>
+        </section>
+
+        <!-- PAINEL DE DETALHES EXPANSÍVEL -->
+        <div id="painelDetalhes" class="painel-detalhes">
+            <div class="painel-topo">
+                <h2 id="painelTitulo">Detalhes</h2>
+                <button id="fecharPainel" class="btn-fechar">✖</button>
+            </div>
+            <p id="painelTexto"></p>
+        </div>
+
+        <a href="index.html" class="btn-voltar-inicio">← Voltar ao Início</a>
+    </main>
+
+    <footer>
+        <p>© 2026 VYRON - Vision in Motion. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/sobrenos.js"></script>
+</body>
+</html>
