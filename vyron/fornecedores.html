@@ -22,22 +22,22 @@
 
     <main class="principal" style="max-width: 700px;">
         <h2>Cadastro de Novos Fornecedores</h2>
-        <p style="color: #cbd5e1; margin-bottom: 20px;">Cadastre sua empresa para fornecer materiais e insumos para a VYRON.</p>
+        <p style="color: #cbd5e1; margin-bottom: 20px;">Cadastre sua empresa para fornecer materiais e insumos para a VYRON em Canoas-RS.</p>
 
         <form id="form-fornecedor">
-            <label for="forn-empresa">Nome da Empresa</label>
+            <label for="forn-empresa">Nome da Empresa *</label>
             <input type="text" id="forn-empresa" placeholder="Razão Social ou Nome Fantasia" required>
 
-            <label for="forn-contato">E-mail / Telefone de Contato</label>
+            <label for="forn-contato">E-mail / Telefone de Contato *</label>
             <input type="text" id="forn-contato" placeholder="comercial@empresa.com / (51) 99999-9999" required>
 
-            <label for="forn-materiais">Tipos de Materiais / Insumos a Fornecer</label>
+            <label for="forn-materiais">Tipos de Materiais / Insumos a Fornecer *</label>
             <textarea id="forn-materiais" rows="3" placeholder="Ex: Tintas automotivas, cera, verniz, peças..." required></textarea>
 
-            <label for="forn-precos">Tabela de Preços e Proposta Comercial</label>
+            <label for="forn-precos">Tabela de Preços e Proposta Comercial *</label>
             <textarea id="forn-precos" rows="4" placeholder="Descreva os preços médios e condições de pagamento" required></textarea>
 
-            <input type="button" value="Cadastrar Fornecedor" onclick="alert('Cadastro enviado com sucesso!')">
+            <button type="submit" class="botao full-width">Cadastrar Fornecedor</button>
         </form>
     </main>
 
@@ -45,5 +45,6 @@
         <p>© 2026 VYRON. Todos os direitos reservados.</p>
     </footer>
 
+    <script src="js/validacao.js"></script>
 </body>
 </html>
