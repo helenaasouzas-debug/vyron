@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYRON | Galeria de Projetos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo"><a href="index.html">VYRON</a></div>
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="sobrenos.html">Sobre Nós</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="galeria.html" class="ativo">Galeria</a>
+            <a href="orcamento.html">Orçamento</a>
+            <a href="fornecedores.html">Fornecedores</a>
+        </nav>
+    </header>
+
+    <main class="principal">
+        <h1>Galeria de Projetos</h1>
+        
+        <div class="filter-buttons">
+            <button class="btn-filter active" onclick="filterGallery('todos')">Todos</button>
+            <button class="btn-filter" onclick="filterGallery('polimento')">Polimento</button>
+            <button class="btn-filter" onclick="filterGallery('pintura')">Pintura</button>
+            <button class="btn-filter" onclick="filterGallery('mecanica')">Mecânica</button>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="polimento">
+                <div class="img-placeholder">Polimento Cerâmico</div>
+                <h4>Polimento Cerâmico</h4>
+            </div>
+            <div class="gallery-item" data-category="pintura">
+                <div class="img-placeholder">Pintura Personalizada</div>
+                <h4>Pintura Personalizada</h4>
+            </div>
+            <div class="gallery-item" data-category="mecanica">
+                <div class="img-placeholder">Revisão de Motor V8</div>
+                <h4>Revisão de Motor V8</h4>
+            </div>
+            <div class="gallery-item" data-category="pintura">
+                <div class="img-placeholder">Proteção de Pintura</div>
+                <h4>Proteção de Pintura</h4>
+            </div>
+        </div>
+
+        <a href="index.html" class="btn-voltar-inicio">← Voltar ao Início</a>
+    </main>
+
+    <footer>
+        <p>© 2026 VYRON. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
