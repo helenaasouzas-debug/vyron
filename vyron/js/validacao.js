@@ -13,8 +13,6 @@ document.addEventListener("DOMContentLoaded", function () {
             link.classList.remove("ativo");
         }
     });
-
-    // (Mantenha aqui o restante das validações de formulário que já tínhamos feito)
 });
     // -------------------------------------------------------------
     // 1. MÁSCARA AUTOMÁTICA DE TELEFONE / WHATSAPP
