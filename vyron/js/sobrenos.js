@@ -1,50 +1,52 @@
-const detalhesVyron = {
-    missao: {
-        titulo: "Missão — Precisão em Cada Detalhe",
-        texto: "Unir estética automotiva e manutenção técnica em Canoas-RS com processos cuidadosos, equipamentos modernos e transparência do início ao fim do serviço."
-    },
-    visao: {
-        titulo: "Visão — Referência em Qualidade e Sustentabilidade",
-        texto: "Ser reconhecida nacionalmente pelo alto padrão de acabamento, confiança dos clientes e uso responsável de insumos e recursos."
-    },
-    valores: {
-        titulo: "Valores — Compromisso com Você e Seu Veículo",
-        texto: "Compromisso com prazos e resultados, integridade nas recomendações, paixão pelo universo automotivo e respeito total a cada cliente."
-    }
-};
+document.addEventListener("DOMContentLoaded", function () {
+    const detalhesVyron = {
+        missao: {
+            titulo: "Missão — Precisão em Cada Detalhe",
+            texto: "Unir estética automotiva e manutenção técnica em Canoas-RS com processos cuidadosos, equipamentos modernos e transparência do início ao fim do serviço."
+        },
+        visao: {
+            titulo: "Visão — Referência em Qualidade e Sustentabilidade",
+            texto: "Ser reconhecida nacionalmente pelo alto padrão de acabamento, confiança dos clientes e uso responsável de insumos e recursos."
+        },
+        valores: {
+            titulo: "Valores — Compromisso com Você e Seu Veículo",
+            texto: "Compromisso com prazos e resultados, integridade nas recomendações, paixão pelo universo automotivo e respeito total a cada cliente."
+        }
+    };
 
-const cardsVyron = document.querySelectorAll(".card[data-chave]");
-const painelDetalhes = document.getElementById("painelDetalhes");
-const painelTitulo = document.getElementById("painelTitulo");
-const painelTexto = document.getElementById("painelTexto");
-const fecharPainel = document.getElementById("fecharPainel");
+    const cardsVyron = document.querySelectorAll(".card[data-chave]");
+    const painelDetalhes = document.getElementById("painelDetalhes");
+    const painelTitulo = document.getElementById("painelTitulo");
+    const painelTexto = document.getElementById("painelTexto");
+    const fecharPainel = document.getElementById("fecharPainel");
 
-function mostrarDetalhe(chave, cardClicado) {
-    const dados = detalhesVyron[chave];
-    if (!dados) return;
+    if (!painelDetalhes) return;
 
-    const jaEstavaAtivo = cardClicado.classList.contains("ativo-card");
-    cardsVyron.forEach((c) => c.classList.remove("ativo-card"));
+    cardsVyron.forEach((card) => {
+        card.addEventListener("click", () => {
+            const chave = card.dataset.chave;
+            const dados = detalhesVyron[chave];
+            if (!dados) return;
 
-    if (jaEstavaAtivo && painelDetalhes.classList.contains("aberto")) {
-        painelDetalhes.classList.remove("aberto");
-        return;
-    }
+            const jaEstavaAtivo = card.classList.contains("ativo-card");
+            cardsVyron.forEach((c) => c.classList.remove("ativo-card"));
 
-    cardClicado.classList.add("ativo-card");
-    painelTitulo.textContent = dados.titulo;
-    painelTexto.textContent = dados.texto;
-    painelDetalhes.classList.add("aberto");
-}
+            if (jaEstavaAtivo && painelDetalhes.classList.contains("aberto")) {
+                painelDetalhes.classList.remove("aberto");
+                return;
+            }
 
-cardsVyron.forEach((card) => {
-    const chave = card.dataset.chave;
-    card.addEventListener("click", () => mostrarDetalhe(chave, card));
-});
-
-if (fecharPainel) {
-    fecharPainel.addEventListener("click", () => {
-        painelDetalhes.classList.remove("aberto");
-        cardsVyron.forEach((c) => c.classList.remove("ativo-card"));
+            card.classList.add("ativo-card");
+            painelTitulo.textContent = dados.titulo;
+            painelTexto.textContent = dados.texto;
+            painelDetalhes.classList.add("aberto");
+        });
     });
-}
+
+    if (fecharPainel) {
+        fecharPainel.addEventListener("click", () => {
+            painelDetalhes.classList.remove("aberto");
+            cardsVyron.forEach((c) => c.classList.remove("ativo-card"));
+        });
+    }
+});
