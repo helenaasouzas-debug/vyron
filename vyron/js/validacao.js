@@ -1,5 +1,22 @@
 document.addEventListener("DOMContentLoaded", function () {
     // -------------------------------------------------------------
+    // SELEÇÃO AUTOMÁTICA DA PÁGINA ATUAL NO HEADER
+    // -------------------------------------------------------------
+    const paginaAtual = window.location.pathname.split("/").pop() || "index.html";
+    const linksHeader = document.querySelectorAll(".menu a");
+
+    linksHeader.forEach(link => {
+        const hrefLink = link.getAttribute("href");
+        if (hrefLink === paginaAtual) {
+            link.classList.add("ativo");
+        } else {
+            link.classList.remove("ativo");
+        }
+    });
+
+    // (Mantenha aqui o restante das validações de formulário que já tínhamos feito)
+});
+    // -------------------------------------------------------------
     // 1. MÁSCARA AUTOMÁTICA DE TELEFONE / WHATSAPP
     // -------------------------------------------------------------
     const campoTelefone = document.getElementById("orc-telefone");
