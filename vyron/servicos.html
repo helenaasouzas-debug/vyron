@@ -4,39 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VYRON | Nossos Serviços</title>
+    <link rel="icon" href="img/icone.jpeg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <header class="cabecalho">
-        <div class="logo"><a href="index.html">VYRON</a></div>
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo.jpeg" alt="VYRON Logo" style="height: 45px; vertical-align: middle;">
+            </a>
+        </div>
         <nav class="menu">
             <a href="index.html">Início</a>
             <a href="sobrenos.html">Sobre Nós</a>
             <a href="servicos.html" class="ativo">Serviços</a>
             <a href="galeria.html">Galeria</a>
             <a href="orcamento.html">Orçamento</a>
-            <a href="fornecedores.html">Fornecedores</a>
         </nav>
     </header>
 
     <main class="principal">
         <h1>Nossos Serviços</h1>
 
-        <!-- CARROSSEL DE SERVIÇOS -->
+        <!-- CARROSSEL DE SERVIÇOS COM SUAS FOTOS -->
         <section class="vyron-carrossel-secao" aria-label="Galeria de serviços VYRON">
             <div class="vyron-carrossel-janela">
                 <div class="vyron-carrossel-trilho" id="carrosselTrilho">
                     <figure class="vyron-slide">
-                        <img src="img/lavagemdetalhada.jpeg" alt="Lavagem detalhada VYRON">
+                        <img src="img/detalhamento.jpeg" alt="Lavagem detalhada VYRON">
                         <figcaption>Lavagem Detalhada — Limpeza profunda e cuidadosa</figcaption>
                     </figure>
                     <figure class="vyron-slide">
-                        <img src="img/montagem.jpeg" alt="Montagem de peças VYRON">
-                        <figcaption>Montagem — Instalação de peças com precisão</figcaption>
-                    </figure>
-                    <figure class="vyron-slide">
-                        <img src="img/manutencaomecanica.jpeg" alt="Manutenção mecânica VYRON">
+                        <img src="img/manutencao.jpeg" alt="Manutenção mecânica VYRON">
                         <figcaption>Manutenção Mecânica — Check-up completo e prevenção</figcaption>
                     </figure>
                     <figure class="vyron-slide">
@@ -44,21 +43,20 @@
                         <figcaption>Pintura Automotiva — Restauração e personalização</figcaption>
                     </figure>
                     <figure class="vyron-slide">
-                        <img src="img/polimento.jpeg" alt="Polimento técnico VYRON">
+                        <img src="img/polimentoceramico.jpeg" alt="Polimento técnico VYRON">
                         <figcaption>Polimento — Acabamento de alto brilho e remoção de riscos</figcaption>
                     </figure>
                     <figure class="vyron-slide">
-                        <img src="img/cristalizacao.jpeg" alt="Cristalização automotiva VYRON">
+                        <img src="img/farois.jpeg" alt="Cristalização automotiva VYRON">
                         <figcaption>Cristalização — Proteção duradoura contra agentes externos</figcaption>
                     </figure>
                 </div>
                 <button type="button" class="vyron-carrossel-btn anterior" id="btnSlideAnterior">‹</button>
                 <button type="button" class="vyron-carrossel-btn proximo" id="btnSlideProximo">›</button>
             </div>
-            <div class="vyron-carrossel-pontos" id="carrosselPontos"></div>
         </section>
 
-        <!-- GRID DE SERVIÇOS -->
+        <!-- GRID DOS 6 SERVIÇOS EXIGIDOS -->
         <section class="servicos">
             <article class="card">
                 <div class="icone">🚘</div>
@@ -82,7 +80,7 @@
                 <div class="icone">🔧</div>
                 <div class="descricao">
                     <h2>Manutenção Mecânica</h2>
-                    <p>Check-up completo, reparos e prevenção de falhas mecânicas e elétricas.</p>
+                    <p>Check-up completo, reparos de motor, freios, suspensão e prevenção de falhas.</p>
                     <a href="orcamento.html">Solicitar Orçamento</a>
                 </div>
             </article>
@@ -118,12 +116,11 @@
         <a href="index.html" class="btn-voltar-inicio">← Voltar ao Início</a>
     </main>
 
-    <!-- RODAPÉ GLOBAL COM CONTATOS DA VYRON -->
-<footer>
-    <p>© 2026 VYRON - Vision in Motion. Todos os direitos reservados.</p>
-    <p>📍 Av. Getúlio Vargas, 123 - Centro, Canoas - RS, 92010-240</p>
-    <p>📧 faleconosco@vyron.com.br | 📞 (51) 99999-9999</p>
-</footer>
+    <footer>
+        <p>© 2026 VYRON - Vision in Motion. Todos os direitos reservados.</p>
+        <p>📍 Av. Getúlio Vargas, 123 - Centro, Canoas - RS, 92010-240</p>
+        <p>📧 faleconosco@vyron.com.br | 📞 (51) 99999-9999</p>
+    </footer>
 
     <script src="js/servicos.js"></script>
 </body>
