@@ -1,4 +1,9 @@
-/* CONFIGURAÇÕES GERAIS */
+/* ==========================================================================
+   VYRON - VISION IN MOTION | CSS GLOBAL COMPLETO
+   Arquivo: css/style.css
+   ========================================================================== */
+
+/* 1. RESET E CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
     padding: 0;
@@ -8,65 +13,89 @@
 
 body {
     min-height: 100vh;
-    color: white;
+    color: #ffffff;
     background-color: #080e22;
     display: flex;
     flex-direction: column;
 }
 
-/* CABEÇALHO */
+/* 2. CABEÇALHO & MENU DE NAVEGAÇÃO */
 .cabecalho {
     height: 75px;
     background-color: #080e22;
     display: flex;
     align-items: center;
-    justify-content: space-around;
-    padding: 0 30px;
+    justify-content: space-between;
+    padding: 0 40px;
     border-bottom: 1px solid #2869d9;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .logo a {
-    font-size: 27px;
-    font-weight: bold;
-    font-style: italic;
-    letter-spacing: 2px;
-    color: white;
+    display: flex;
+    align-items: center;
     text-decoration: none;
+}
+
+.logo img,
+.logo-img {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
 }
 
 .menu {
     display: flex;
     gap: 25px;
+    align-items: center;
 }
 
 .menu a {
     color: #cbd5e1;
     text-decoration: none;
-    font-size: 14px;
-    transition: 0.3s;
+    font-size: 15px;
+    font-weight: 500;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
 }
 
+/* DESTAQUE DA PÁGINA ATIVA NO MENU */
 .menu a:hover,
 .menu a.ativo {
-    color: #367df5;
+    color: #38bdf8 !important;
+    font-weight: 600;
+    border-bottom-color: #38bdf8 !important;
 }
 
-/* PRINCIPAL */
+/* 3. ESTRUTURA PRINCIPAL */
 .principal {
     max-width: 1000px;
-    margin: auto;
+    margin: 0 auto;
     padding: 40px 20px;
     width: 100%;
+    flex: 1;
 }
 
-h1, h2 {
+h1 {
+    font-size: 32px;
+    color: #ffffff;
     margin-bottom: 20px;
+    font-weight: 700;
 }
 
-/* HERO INÍCIO COM IMAGEM FUNDO.PNG */
+h2 {
+    font-size: 22px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+/* 4. TELA INÍCIO / HERO BANNER */
 .inicio {
     min-height: calc(100vh - 75px);
-    background-image: linear-gradient(rgba(3, 10, 29, 0.5), rgba(3, 10, 29, 0.7)), url("../img/fundo.png");
+    background-image: linear-gradient(rgba(3, 10, 29, 0.65), rgba(3, 10, 29, 0.85)), url("../img/fundo.png");
     background-size: cover;
     background-position: center;
     display: flex;
@@ -76,38 +105,51 @@ h1, h2 {
     padding: 20px;
 }
 
+.conteudo {
+    max-width: 800px;
+}
+
 .conteudo h1 {
     font-size: 48px;
     font-weight: bold;
-    text-shadow: 2px 3px 10px black;
+    color: #ffffff;
+    text-shadow: 2px 3px 10px rgba(0, 0, 0, 0.8);
+    margin-bottom: 15px;
 }
 
 .conteudo p {
     font-size: 20px;
     margin-bottom: 30px;
+    color: #cbd5e1;
 }
 
+/* BOTÕES GERAIS */
 .botao {
     display: inline-block;
     background-color: #1264e8;
-    color: white;
+    color: #ffffff;
     padding: 14px 28px;
     border-radius: 7px;
     text-decoration: none;
     font-size: 16px;
-    transition: 0.3s;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
 }
 
 .botao:hover {
     background-color: #2588ff;
-    transform: scale(1.05);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(37, 136, 255, 0.4);
 }
 
 .full-width {
     width: 100%;
 }
 
-/* SOBRE NÓS */
+/* 5. TELA SOBRE NÓS */
 .historia-layout {
     display: grid;
     grid-template-columns: 1.25fr 0.85fr;
@@ -116,16 +158,24 @@ h1, h2 {
     margin-bottom: 2rem;
 }
 
+.historia-texto p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
 .historia-midia img {
     width: 100%;
     border-radius: 12px;
     border: 1px solid #2869d9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
 }
 
 .cards-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 1.4rem;
+    margin-top: 20px;
 }
 
 .card {
@@ -135,30 +185,47 @@ h1, h2 {
     padding: 20px;
     text-align: center;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
-.card:hover, .card.ativo-card {
+.card:hover,
+.card.ativo-card {
     transform: translateY(-5px);
     border-color: #38bdf8;
-    box-shadow: 0 0 15px rgba(34, 211, 238, 0.3);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.3);
+}
+
+.card .icone {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #cbd5e1;
 }
 
 .card-dica {
     display: block;
-    margin-top: 10px;
+    margin-top: 12px;
     font-size: 0.8rem;
-    color: #22d3ee;
+    color: #38bdf8;
 }
 
-/* PAINEL DE DETALHES */
 .painel-detalhes {
     display: none;
     margin-top: 1.5rem;
     padding: 1.25rem;
     border-radius: 12px;
-    border: 1px solid #22d3ee;
+    border: 1px solid #38bdf8;
     background: rgba(8, 24, 52, 0.95);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
 }
 
 .painel-detalhes.aberto {
@@ -169,27 +236,28 @@ h1, h2 {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-bottom: 10px;
 }
 
 .btn-fechar {
     background: transparent;
     border: none;
-    color: white;
+    color: #ffffff;
     font-size: 1.2rem;
     cursor: pointer;
 }
 
-/* CARROSSEL */
+/* 6. CARROSSEL DE SERVIÇOS */
 .vyron-carrossel-secao {
-    max-width: 600px;
-    margin: 0 auto 2rem;
+    max-width: 650px;
+    margin: 0 auto 2.5rem;
 }
 
 .vyron-carrossel-janela {
     position: relative;
     overflow: hidden;
     border-radius: 12px;
-    border: 1px solid #2869d9;
+    border: 1.5px solid #2869d9;
 }
 
 .vyron-carrossel-trilho {
@@ -204,74 +272,110 @@ h1, h2 {
 
 .vyron-slide img {
     width: 100%;
-    height: 240px;
+    height: 260px;
     object-fit: cover;
+    display: block;
 }
 
 .vyron-slide figcaption {
     position: absolute;
     bottom: 0;
     width: 100%;
-    padding: 10px;
+    padding: 12px;
     background: rgba(4, 12, 26, 0.85);
     font-size: 0.9rem;
+    text-align: center;
+    color: #ffffff;
 }
 
 .vyron-carrossel-btn {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
     border-radius: 50%;
-    background: rgba(6, 19, 41, 0.8);
-    color: white;
-    border: 1px solid #22d3ee;
+    background: rgba(6, 19, 41, 0.85);
+    color: #ffffff;
+    border: 1px solid #38bdf8;
     cursor: pointer;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.vyron-carrossel-btn:hover {
+    background: #1264e8;
 }
 
 .vyron-carrossel-btn.anterior { left: 10px; }
 .vyron-carrossel-btn.proximo { right: 10px; }
 
-/* SERVIÇOS GRID */
+/* GRID DE SERVIÇOS */
 .servicos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 15px;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.descricao h2 {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.descricao p {
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-bottom: 10px;
 }
 
 .descricao a {
     display: inline-block;
-    background: #2365d5;
-    color: white;
+    background: #1264e8;
+    color: #ffffff;
     text-decoration: none;
-    font-size: 12px;
-    padding: 6px 12px;
+    font-size: 13px;
+    padding: 8px 14px;
     border-radius: 5px;
-    margin-top: 8px;
+    transition: 0.3s;
 }
 
-/* GALERIA DA ETAPA II COM IMAGENS */
+.descricao a:hover {
+    background-color: #2588ff;
+}
+
+/* 7. GALERIA DE PROJETOS & BOTÕES DE FILTRO SELECIONADOS */
 .filtros-galeria {
     display: flex;
-    gap: 10px;
+    gap: 12px;
     justify-content: center;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
 }
 
 .btn-filter {
     background: #051124;
     border: 1.5px solid #2869d9;
-    color: white;
-    padding: 8px 16px;
+    color: #ffffff;
+    padding: 9px 20px;
     border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
-.btn-filter.active, .btn-filter:hover {
-    background: #1264e8;
-    border-color: #38bdf8;
+/* ESTADO SELECIONADO/ATIVO DOS BOTÕES DA GALERIA */
+.btn-filter.active,
+.btn-filter:hover {
+    background: #1264e8 !important;
+    border-color: #38bdf8 !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.4);
 }
 
 .gallery-grid {
@@ -302,47 +406,91 @@ h1, h2 {
 }
 
 .gallery-item h4 {
-    padding: 12px;
+    padding: 14px;
     text-align: center;
     font-size: 15px;
     color: #e2e8f0;
 }
 
-/* FORMULÁRIOS */
+/* 8. FORMULÁRIOS, CONTATO & FORNECEDORES */
 .cdivpai {
     display: flex;
     gap: 40px;
+    flex-wrap: wrap;
 }
 
-input[type="text"], input[type="email"], select, textarea {
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
     width: 100%;
-    padding: 8px;
-    border: 1.5px solid #4f83f1;
+    padding: 10px;
+    border: 1.5px solid #2869d9;
     border-radius: 6px;
     background-color: #051124;
-    color: white;
+    color: #ffffff;
     margin-top: 5px;
     margin-bottom: 15px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+}
+
+.map-placeholder {
+    height: 200px;
+    background: #051124;
+    border: 2px solid #2869d9;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 18px;
 }
 
 .btn-whatsapp {
     display: inline-block;
     background-color: #051124;
-    color: white;
-    border: 1.5px solid #4f83f1;
+    color: #ffffff;
+    border: 1.5px solid #2869d9;
     padding: 10px 20px;
     border-radius: 8px;
     text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1264e8;
+    border-color: #38bdf8;
 }
 
 .btn-voltar-inicio {
     display: inline-block;
-    margin-top: 20px;
+    margin-top: 25px;
     color: #cbd5e1;
     text-decoration: none;
+    transition: color 0.3s;
 }
 
-/* RODAPÉ GLOBAL COM CONTATOS */
+.btn-voltar-inicio:hover {
+    color: #38bdf8;
+}
+
+/* 9. RODAPÉ GLOBAL */
 footer {
     background-color: #080e22;
     text-align: center;
