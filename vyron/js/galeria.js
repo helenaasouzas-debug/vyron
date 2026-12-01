@@ -6,11 +6,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
     botoesFiltro.forEach(function (botao) {
         botao.addEventListener("click", function () {
+            // 1. Remove a classe 'active' de todos os botões
             botoesFiltro.forEach(b => b.classList.remove("active"));
+            
+            // 2. Adiciona a classe 'active' apenas ao botão clicado
             this.classList.add("active");
 
-            const categoria = this.getAttribute("data-category");
+            // 3. Obtém a categoria do atributo data-category
+            const categoria = this.getAttribute("data-category") || "todos";
 
+            // 4. Exibe ou oculta os cards da galeria conforme a categoria
             itensGaleria.forEach(function (item) {
                 const itemCategoria = item.getAttribute("data-category");
                 if (categoria === "todos" || itemCategoria === categoria) {
