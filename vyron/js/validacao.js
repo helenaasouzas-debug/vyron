@@ -38,7 +38,12 @@ document.addEventListener("DOMContentLoaded", function () {
                 return;
             }
 
-            alert(`✅ Obrigado, ${nome}! Sua solicitação para "${servico}" foi enviada com sucesso.\nEntraremos em contato via WhatsApp/E-mail.`);
+            if (telefone.replace(/\D/g, "").length < 10) {
+                alert("⚠️ Informe um número de telefone com DDD válido.");
+                return;
+            }
+
+            alert(`✅ Obrigado, ${nome}! Sua solicitação para "${servico}" foi enviada com sucesso.\nEntraremos em contato via WhatsApp/E-mail em breve.`);
             formOrcamento.reset();
         });
     }
