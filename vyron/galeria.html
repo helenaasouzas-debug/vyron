@@ -4,61 +4,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VYRON | Galeria de Projetos</title>
+    <link rel="icon" href="img/icone.jpeg">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
     <header class="cabecalho">
-        <div class="logo"><a href="index.html">VYRON</a></div>
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo.jpeg" alt="VYRON Vision in Motion" class="logo-img">
+            </a>
+        </div>
         <nav class="menu">
             <a href="index.html">Início</a>
             <a href="sobrenos.html">Sobre Nós</a>
             <a href="servicos.html">Serviços</a>
             <a href="galeria.html" class="ativo">Galeria</a>
             <a href="orcamento.html">Orçamento</a>
-            <a href="fornecedores.html">Fornecedores</a>
         </nav>
     </header>
 
     <main class="principal">
         <h1>Galeria de Projetos</h1>
         
-        <div class="filter-buttons">
-            <button class="btn-filter active">Todos</button>
-            <button class="btn-filter">Polimento</button>
-            <button class="btn-filter">Pintura</button>
-            <button class="btn-filter">Mecânica</button>
+        <!-- Botões de Filtro -->
+        <div class="filtros-galeria">
+            <button type="button" class="btn-filter active" data-category="todos">TODOS</button>
+            <button type="button" class="btn-filter" data-category="polimento">POLIMENTO</button>
+            <button type="button" class="btn-filter" data-category="pintura">PINTURA</button>
+            <button type="button" class="btn-filter" data-category="mecanica">MECÂNICA</button>
         </div>
 
+        <!-- Grid de Fotos com Arquivos Reais -->
         <div class="gallery-grid">
             <div class="gallery-item" data-category="polimento">
-                <div class="img-placeholder">Polimento Cerâmico</div>
+                <img src="img/polimentoceramico.jpeg" alt="Polimento Cerâmico Mercedes">
                 <h4>Polimento Cerâmico</h4>
             </div>
             <div class="gallery-item" data-category="pintura">
-                <div class="img-placeholder">Pintura Personalizada</div>
+                <img src="img/pintura.jpeg" alt="Pintura Automotiva">
                 <h4>Pintura Personalizada</h4>
             </div>
             <div class="gallery-item" data-category="mecanica">
-                <div class="img-placeholder">Revisão de Motor V8</div>
-                <h4>Revisão de Motor V8</h4>
+                <img src="img/manutencao.jpeg" alt="Manutenção Mecânica no Elevador">
+                <h4>Revisão de Motor & Mecânica</h4>
+            </div>
+            <div class="gallery-item" data-category="polimento">
+                <img src="img/detalhamento.jpeg" alt="Detalhamento de Rodas">
+                <h4>Detalhamento de Rodas</h4>
+            </div>
+            <div class="gallery-item" data-category="polimento">
+                <img src="img/farois.jpeg" alt="Recuperação de Faróis">
+                <h4>Recuperação de Faróis</h4>
             </div>
             <div class="gallery-item" data-category="pintura">
-                <div class="img-placeholder">Proteção de Pintura</div>
-                <h4>Proteção de Pintura</h4>
+                <img src="img/interiores.jpeg" alt="Restauração de Interiores">
+                <h4>Restauração de Interiores</h4>
             </div>
         </div>
-
-        <a href="index.html" class="btn-voltar-inicio">← Voltar ao Início</a>
     </main>
 
-    <!-- RODAPÉ GLOBAL COM CONTATOS DA VYRON -->
-<footer>
-    <p>© 2026 VYRON - Vision in Motion. Todos os direitos reservados.</p>
-    <p>📍 Av. Getúlio Vargas, 123 - Centro, Canoas - RS, 92010-240</p>
-    <p>📧 faleconosco@vyron.com.br | 📞 (51) 99999-9999</p>
-</footer>
-
+    <footer>
+        <p>© 2026 VYRON - Vision in Motion. Todos os direitos reservados.</p>
+        <p>📍 Av. Getúlio Vargas, 123 - Centro, Canoas - RS, 92010-240</p>
+    </footer>
     <script src="js/galeria.js"></script>
 </body>
 </html>
